@@ -1,4 +1,4 @@
-Welcome to the RepDev wiki!
+Welcome to the RepDev wiki! Please help by improving this page!
 
 Installation Instructions
 1. Download the latest version of Sun Java from Java.com. If you already have 1.5/5.0 or greater installed, you are all set.
