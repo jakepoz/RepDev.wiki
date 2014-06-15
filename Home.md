@@ -8,5 +8,8 @@ Installation Instructions
 1. Click the left most button on the toolbar you see, which looks like a gear with a "+" sign. This will ask for Symitar login info.
 1. Once you are connected, you can create projects, edit files, run reports, and more!
 
+Documentation is available for download here:
+<a href="https://github.com/jakepoz/RepDev-downloads/raw/master/RepDev_Guide.pdf">RepDev Guide</a>
+
 Note for Windows 2000 Users:
 Windows 2000 users need to install GDI+ from Microsoft before RepDev will work correctly. Visit: http://www.microsoft.com/downloads/details.aspx?FamilyID=6a63ab9c-df12-4... to get the download.
