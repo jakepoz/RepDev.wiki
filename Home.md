@@ -3,12 +3,12 @@ Welcome to the RepDev wiki! Please help by improving this page!
 <h3><i>The current version is 1.6.9</i></h3>
 
 Installation Instructions<BR>
-1. Download the latest version of Sun Java from Java.com. If you already have 1.6/6.0 or greater installed, you are all set.<BR>
-2. Download and extract the RepDev Zip file from this site to a folder on your local machine.<BR>
-3. Run the "repdev.exe" file you see in the folder you just extracted to.<BR>
-4. Go to Tools->Options in the main menu at the top and enter the right IP address for your symitar host in the box provided. If you use the "Local Symitar Emulation" method, it will allow you to just save files to your local drive, but this is mostly for just development testing for us.<BR>
-5. Click the left most button on the toolbar you see, which looks like a gear with a "+" sign. This will ask for Symitar login info.<BR>
-6. Once you are connected, you can create projects, edit files, run reports, and more!<BR><BR>
+<B>1.</B> Download the latest version of Sun Java from Java.com. If you already have 1.6/6.0 or greater installed, you are all set.<BR>
+<B>2.</B> Download and extract the <a href="https://github.com/jakepoz/RepDev-downloads">RepDev Zip file</a> from this site to a folder on your local machine.<BR>
+<B>3.</B> Run the "repdev.exe" file you see in the folder you just extracted to.<BR>
+<B>4.</B> Go to Tools->Options in the main menu at the top and enter the right IP address for your symitar host in the box provided. If you use the "Local Symitar Emulation" method, it will allow you to just save files to your local drive, but this is mostly for just development testing for us.<BR>
+<B>5.</B> Click the left most button on the toolbar you see, which looks like a gear with a "+" sign. This will ask for Symitar login info.<BR>
+<B>6.</B> Once you are connected, you can create projects, edit files, run reports, and more!<BR>
 
 Documentation/Quick Start Guide is available for download here:
 <a href="https://github.com/jakepoz/RepDev-downloads/raw/master/RepDev_Guide.pdf">RepDev Guide</a>
