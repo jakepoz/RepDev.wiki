@@ -16,7 +16,7 @@ Use SSH (64 bit OS)<BR>
 **Putty Session**<BR>
 [HKEY_CURRENT_USER\Software\SimonTatham\PuTTY\Sessions\aixterm]<BR>
 "TerminalType"="aixterm"<BR>
-
-**Putty cached SSH Key**
-[HKEY_CURRENT_USER\Software\SimonTatham\PuTTY\SshHostKeys]
-"rsa2@22:symitar"="0x10001,YOURHOSTSSHKEYHERE"
+<BR>
+**Putty cached SSH Key**<BR>
+[HKEY_CURRENT_USER\Software\SimonTatham\PuTTY\SshHostKeys]<BR>
+"rsa2@22:symitar"="0x10001,YOURHOSTSSHKEYHERE"<BR>
