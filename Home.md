@@ -1,6 +1,6 @@
 Welcome to the RepDev wiki! Please help by improving this page!
 
-<h3><i>The current version is 1.6.11</i></h3>
+<h3><i>The current version is 1.7.0</i></h3>
 
 Installation Instructions<BR>
 <B>1.</B> Download the latest version of Sun Java from Java.com. If you already have 1.6/6.0 or greater installed, you are all set.<BR>
