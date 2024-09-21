@@ -1,3 +1,5 @@
+# This is depreciated.  See Quick Start Guide for details
+
 So far there have not been too many users having issues using SSH.  But if you are having problems, you’ve come to the right place.  In order for SSH to work, you will need two things.  You will need a putty session called aixterm you and will need to cache the SSH key for your host. 
 
 As of RepDev 1.7.0, RepDev should automatically cache the SSH Key for you.  But, if for some reason RepDev does not, then follow the steps below to cache it.
