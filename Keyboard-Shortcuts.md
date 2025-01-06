@@ -3,6 +3,7 @@
 **Ctrl-D:** Install w/o confirm<BR>
 **Ctrl-F:** Find<BR>
 **Ctrl-G:** Goto section<BR>
+**Ctrl-H:** Re-Highlight Syntax<BR>
 **Ctrl-L:** Goto line<BR>
 **Ctrl-O:** Open file<BR>
 **Ctrl-P:** Print<BR>
